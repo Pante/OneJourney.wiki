@@ -18,7 +18,3 @@ Navigate to the project directory
 
 Type `ng serve` to run the application.
 (The application will run on localhost:4200)
-
-## 
-
-The login credentials are in the markdown sheet
