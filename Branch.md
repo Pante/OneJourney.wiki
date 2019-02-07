@@ -1,4 +1,10 @@
+## Workflow
 
+![Git Flow Img](https://msdnshared.blob.core.windows.net/media/2016/06/ghflow.png)
+
+* Any issues or features should create a separate branch based from master.<br>
+* All branches always must be updated to master.
+* Before pushing a commit, please re-base from master.
 ## Branches
 
 [`master`](https://github.com/Pante/OneJourney/tree/master) : <br>
