@@ -18,12 +18,3 @@ Navigate to the project directory
 
 Type `ng serve` to run the application.
 (The application will run on localhost:4200)
-
-
-## Getting Started
-
-Here are some of the materials to read up
-
-* [Angular](https://angular.io/tutorial)
-
-* [Git](https://git-scm.com/docs/gittutorial)
