@@ -1,20 +1,15 @@
-# Installation Guide
-### Requirements
-### If you're on Mac
-You will need to install Node.js. Open up terminal & type in `brew install node` (For `brew` look [here](https://brew.sh/))
-### If you're on Windows
-You just have to install Node from [here](https://nodejs.org/en/)
+# Tutorial
 
-###  
-To see whether you've install Node.js & NPM. Type in `node -v` and `npm -v`
+## Knowledge Requirement
 
-## Running the project
-Clone the project.
+Before starting this project, you will have to need some knowledge upon these subjects.
 
-Navigate to the project directory
-`cd site/your-site` and type this command
-`npm install`
-(This should install all the necessary packages for the project)
+1. Development
+    * [AngularJS](https://angular.io/tutorial)
+        * [HTTP Protocol](https://angular.io/guide/http)
+        * [Interceptor](https://medium.com/aviabird/http-interceptor-angular2-way-e57dc2842462)
+    * JSON
+2. Testing
+    * [Protractor](https://www.protractortest.org/#/tutorial)
 
-Type `ng serve` to run the application. <br>
-(The application will run on localhost:4200)
+
