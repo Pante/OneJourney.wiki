@@ -44,5 +44,6 @@ Type `ng serve` to run the application. <br>
 Please run the application on either Firefox or Chrome
 
 ***
+## Getting Started
 
 Click [here](https://github.com/Pante/OneJourney/wiki/Getting-Started) for more information
