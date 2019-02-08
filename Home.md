@@ -22,8 +22,8 @@ Navigate to the project directory
 `cd site/your-site` and type this command
 `npm install`
 <br>
-(This should install all the necessary packages for the project)
+<sub>(This should install all the necessary packages for the project)</sub>
 
 Type `ng serve` to run the application. <br>
-(The application will run on localhost:4200)
+<sub>(The application will run on localhost:4200)</sub>
 
