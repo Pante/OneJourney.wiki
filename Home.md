@@ -21,6 +21,7 @@ Clone the project.
 Navigate to the project directory
 `cd site/your-site` and type this command
 `npm install`
+<br>
 (This should install all the necessary packages for the project)
 
 Type `ng serve` to run the application. <br>
