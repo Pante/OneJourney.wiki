@@ -27,4 +27,6 @@ Navigate to the project directory
 Type `ng serve` to run the application. <br>
 <sub>(The application will run on localhost:4200)</sub>
 
+***
+
 Click [here](https://github.com/Pante/OneJourney/wiki/Getting-Started) for more information
