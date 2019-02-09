@@ -14,7 +14,7 @@ Commits should not be directly be committed into this branch.</sub>
 
 [`stable`](https://github.com/Pante/OneJourney/tree/stable) : <br>
 <sub>
-This is a replicate of the main branch with comments. <br>
-Should never merge with the master branch. <br>
-Must be consistently re-based from master.
+This is a documented replicate of the main branch that denotes a stable release. <br>
+Should never merge into the master branch. <br>
+Must be consistently sync-ed from master.
 </sub>
