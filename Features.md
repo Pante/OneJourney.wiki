@@ -24,4 +24,4 @@
 
 * ### Mail
 
-    1. Receives OTP when using the Box on Block 27 Level 5
+    1. Receives OTP when using the eLocker on Block 27 Level 5
