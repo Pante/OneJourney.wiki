@@ -4,7 +4,7 @@ Welcome to One Journey! Here is the documentation for this project.
 
 OneJourney is an AngularJS web application which aims to be self-service, one-stop site for all ICT staffs and student. It automates and handles all ICT-related matters, managing events, leaderboard, submission of MC and reward system. It has been integrated the eLocker System at block 27 Level 5 with the reward system.
 
-### Why AngularJS
+### Why Angular
 
 With Angular, there are many tools available to get started on crafting the application right away. You have directives to give HTML elements dynamic behavior. You can power up the forms using FormControl and introduce various validation rules. You may easily send asynchronous HTTP requests of various types. You can set up routing with little hassle.
 
