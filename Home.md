@@ -47,4 +47,14 @@ Please run the application on either Firefox or Chrome
 ***
 ## Getting Started
 
-Click [here](https://github.com/Pante/OneJourney/wiki/Getting-Started) for more information
+Click [here](https://github.com/Pante/OneJourney/wiki/Getting-Started) for more information.
+
+## Documentation
+
+For more documentation, switch branch from `master` to `stable`,
+
+type this command: 
+
+`npm run compodoc`
+
+This will auto generate the document for the software application.
